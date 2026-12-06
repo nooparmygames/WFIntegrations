@@ -5,17 +5,17 @@ using Wise Feline Influence Maps.
 
 ## Downloads
 
-The WFInfluenceMapsIntegration 3.5.0 binaries require Wise Feline Utility AI 3.5.0
-(Ultimate or Lite) and Wise Feline Influence Maps 3.5.0.
+The WFInfluenceMapsIntegration 3.6.0 binaries require Wise Feline Utility AI 3.6.0
+(Ultimate or Lite) and Wise Feline Influence Maps 3.6.0.
 Choose the ZIP for your Utility AI edition and exact Unreal Engine version. The Win64 builds
 include Editor, Development and Shipping build products and work in Blueprint-only projects.
 Compile the source against the matching dependencies for other target platforms.
 
 | Unreal Engine | Ultimate (Win64) | Lite (Win64) |
 | --- | --- | --- |
-| UE 5.8 | [wfimapint58350.zip](https://downloads.nooparmygames.com/releases/3.5.0/integrations/wfimapint58350.zip) | [wfimapintlite58350.zip](https://downloads.nooparmygames.com/releases/3.5.0/integrations/wfimapintlite58350.zip) |
-| UE 5.7 | [wfimapint57350.zip](https://downloads.nooparmygames.com/releases/3.5.0/integrations/wfimapint57350.zip) | [wfimapintlite57350.zip](https://downloads.nooparmygames.com/releases/3.5.0/integrations/wfimapintlite57350.zip) |
-| UE 5.6 | [wfimapint56350.zip](https://downloads.nooparmygames.com/releases/3.5.0/integrations/wfimapint56350.zip) | [wfimapintlite56350.zip](https://downloads.nooparmygames.com/releases/3.5.0/integrations/wfimapintlite56350.zip) |
+| UE 5.8 | [wfimapint58360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapint58360.zip) | [wfimapintlite58360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapintlite58360.zip) |
+| UE 5.7 | [wfimapint57360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapint57360.zip) | [wfimapintlite57360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapintlite57360.zip) |
+| UE 5.6 | [wfimapint56360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapint56360.zip) | [wfimapintlite56360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapintlite56360.zip) |
 
 Create a `Plugins/WFInfluenceMapsIntegration` folder under your project and extract the ZIP
 contents directly into it. The descriptor should be at
@@ -71,6 +71,10 @@ close path following must get, so arrival can stop short of the exact cell cente
 Influence values choose the destination. Movement uses ordinary NavMesh path costs, so a path
 to a low-danger cell can still cross dangerous cells. A sample that promises safe routes needs
 an additional routing strategy and must check the path itself.
+
+## 3.6.0
+
+- Version aligned with Utility AI and Influence Maps 3.6.0. The action and consideration API is unchanged.
 
 ## 3.5.0
 

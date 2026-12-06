@@ -6,16 +6,16 @@ to Wise Feline Utility AI. For actions and considerations that read influence ma
 
 ## Downloads
 
-The WFIntegrations 3.5.0 binaries require Wise Feline Utility AI 3.5.0 (Ultimate or Lite).
+The WFIntegrations 3.6.0 binaries require Wise Feline Utility AI 3.6.0 (Ultimate or Lite).
 Choose the ZIP for your Utility AI edition and exact Unreal Engine version. The Win64 builds
 include Editor, Development and Shipping build products and work in Blueprint-only projects.
 Compile the source against the matching dependencies for other target platforms.
 
 | Unreal Engine | Ultimate (Win64) | Lite (Win64) |
 | --- | --- | --- |
-| UE 5.8 | [wfint58350.zip](https://downloads.nooparmygames.com/releases/3.5.0/integrations/wfint58350.zip) | [wfintlite58350.zip](https://downloads.nooparmygames.com/releases/3.5.0/integrations/wfintlite58350.zip) |
-| UE 5.7 | [wfint57350.zip](https://downloads.nooparmygames.com/releases/3.5.0/integrations/wfint57350.zip) | [wfintlite57350.zip](https://downloads.nooparmygames.com/releases/3.5.0/integrations/wfintlite57350.zip) |
-| UE 5.6 | [wfint56350.zip](https://downloads.nooparmygames.com/releases/3.5.0/integrations/wfint56350.zip) | [wfintlite56350.zip](https://downloads.nooparmygames.com/releases/3.5.0/integrations/wfintlite56350.zip) |
+| UE 5.8 | [wfint58360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfint58360.zip) | [wfintlite58360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfintlite58360.zip) |
+| UE 5.7 | [wfint57360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfint57360.zip) | [wfintlite57360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfintlite57360.zip) |
+| UE 5.6 | [wfint56360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfint56360.zip) | [wfintlite56360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfintlite56360.zip) |
 
 Create a `Plugins/WFIntegrations` folder under your project and extract the ZIP contents
 directly into it. The descriptor should be at `Plugins/WFIntegrations/WFIntegrations.uplugin`.
@@ -42,6 +42,10 @@ enables the Smart Objects, Gameplay Abilities and Gameplay Behavior Smart Object
 
 The [Living Village guide](https://nooparmygames.com/WF-UtilityAI-Unreal/articles/living-village.html)
 shows how villagers use WFIntegrations to claim and use Smart Objects.
+
+## 3.6.0
+
+- Version aligned with Utility AI 3.6.0. The Smart Object and GAS API is unchanged.
 
 ## 3.5.0
 

@@ -1,7 +1,7 @@
 {
   "FileVersion": 3,
-  "Version": 3,
-  "VersionName": "3.5.0",
+  "Version": 4,
+  "VersionName": "3.6.0",
   "FriendlyName": "WF Influence Maps Integration",
   "Description": "Influence Maps actions and considerations for Wise Feline Utility AI",
   "Category": "Other",
