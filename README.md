@@ -21,6 +21,7 @@ For projects using the 3.5.0 Fab plugins, use the [3.5.0 downloads](https://gith
 
 | Unreal Engine | Ultimate (Win64) | Lite (Win64) |
 | --- | --- | --- |
+| UE 5.9 | [wfint59360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfint59360.zip) | [wfintlite59360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfintlite59360.zip) |
 | UE 5.8 | [wfint58360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfint58360.zip) | [wfintlite58360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfintlite58360.zip) |
 | UE 5.7 | [wfint57360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfint57360.zip) | [wfintlite57360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfintlite57360.zip) |
 | UE 5.6 | [wfint56360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfint56360.zip) | [wfintlite56360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfintlite56360.zip) |
@@ -29,6 +30,7 @@ For projects using the 3.5.0 Fab plugins, use the [3.5.0 downloads](https://gith
 
 | Unreal Engine | Ultimate (Win64) | Lite (Win64) |
 | --- | --- | --- |
+| UE 5.9 | [wfimapint59360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapint59360.zip) | [wfimapintlite59360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapintlite59360.zip) |
 | UE 5.8 | [wfimapint58360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapint58360.zip) | [wfimapintlite58360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapintlite58360.zip) |
 | UE 5.7 | [wfimapint57360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapint57360.zip) | [wfimapintlite57360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapintlite57360.zip) |
 | UE 5.6 | [wfimapint56360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapint56360.zip) | [wfimapintlite56360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapintlite56360.zip) |

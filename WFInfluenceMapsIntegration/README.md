@@ -13,6 +13,7 @@ Compile the source against the matching dependencies for other target platforms.
 
 | Unreal Engine | Ultimate (Win64) | Lite (Win64) |
 | --- | --- | --- |
+| UE 5.9 | [wfimapint59360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapint59360.zip) | [wfimapintlite59360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapintlite59360.zip) |
 | UE 5.8 | [wfimapint58360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapint58360.zip) | [wfimapintlite58360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapintlite58360.zip) |
 | UE 5.7 | [wfimapint57360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapint57360.zip) | [wfimapintlite57360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapintlite57360.zip) |
 | UE 5.6 | [wfimapint56360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapint56360.zip) | [wfimapintlite56360.zip](https://downloads.nooparmygames.com/releases/3.6.0/integrations/wfimapintlite56360.zip) |
